@@ -1815,3 +1815,72 @@ section[id="videos"] {
   margin-left: 8px;
   display: block;
 }
+
+/* REDES SOCIAIS - CONTATO */
+
+#contato .contato-redes {
+  text-align: center;
+  margin-top: 35px;
+  padding: 30px 20px;
+}
+
+#contato .contato-redes h3 {
+  font-size: 26px;
+  color: #003a83;
+  margin-bottom: 10px;
+}
+
+#contato .contato-redes p {
+  font-size: 16px;
+  color: #64748b;
+  margin-bottom: 25px;
+}
+
+#contato .contato-botoes {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+#contato .rede-botao {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 16px 30px;
+  border-radius: 15px;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.3s ease;
+}
+
+#contato .rede-botao:hover {
+  transform: translateY(-5px);
+}
+
+#contato .instagram-btn {
+  background: #c13584;
+}
+
+#contato .youtube-btn {
+  background: #e62117;
+}
+
+#contato .email-btn {
+  background: #0058c6;
+}
+
+@media (max-width: 600px) {
+  #contato .contato-botoes {
+    flex-direction: column;
+  }
+
+  #contato .rede-botao {
+    width: 100%;
+    max-width: 300px;
+  }
+}
