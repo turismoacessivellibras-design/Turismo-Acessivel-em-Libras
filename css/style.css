@@ -1305,15 +1305,6 @@ nav a:not(.btn-menu)::after {
   color: #00306f !important;
 }
 
-/* Remove transparências tipo glass dos principais componentes */
-.tag,
-.logo-card,
-.glossary-hero-image,
-.info-card,
-.member,
-.glossary-card,
-.media-card {}
-
 .tag {
   background: #e3efff;
   border-color: rgba(0, 71, 179, .16);
@@ -1387,11 +1378,6 @@ footer {
   background: rgba(0, 47, 111, .76);
   border-color: rgba(255, 255, 255, .20);
 }
-
-/* =========================================================
-   BOTÃO DE DESTAQUE — GLOSSÁRIO
-   Elemento principal de navegação do site.
-   ========================================================= */
 
 .btn-glossario-featured {
   position: relative;
